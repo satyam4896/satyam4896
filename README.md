@@ -25,6 +25,8 @@ Project descriptions summarize the systems, including collaborative work; they d
 
 First author of a collaborative survey manuscript submitted to a Springer journal in December 2026 (not yet accepted or published). The work examines adversarial threats, defense strategies, evaluation gaps and the security implications of integrating LLMs into cyber-physical systems.
 
+**[Research companion repository](https://github.com/satyam4896/llm-security-cps)** — public research overview, selected literature, evaluation roadmap and an offline policy-validation teaching example. The submitted manuscript is not included.
+
 My research interests include robust retrieval-augmented generation (RAG), LLM security, AI agents and adversarial machine learning.
 
 ## Technical skills
